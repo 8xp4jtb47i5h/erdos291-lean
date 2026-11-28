@@ -73,8 +73,8 @@ automation:
       framework: "Claude Code"
       tool_setup: >-
         AI agent working in a local shell with Lean 4, Lake and Mathlib. It checked the statement
-        numerically for n < 300 and all primes p ≤ n, then wrote the proof, compiling it
-        repeatedly.
+        numerically for all 10325 pairs (n, p) with 1 ≤ n < 300 and p ≤ n prime, then wrote the
+        proof, compiling it repeatedly.
       cost:
         wall_time: "about one hour"
         spend_usd: "subscription-based"
@@ -101,8 +101,8 @@ review:
     - "none"
   notes: >-
     The statement and definitions were compared character by character with the Formal
-    Conjectures file at the commit above, and the statement was checked numerically for 4660
-    pairs (n, p). No independent human mathematical review has been performed.
+    Conjectures file at the commit above, and the statement was checked numerically for all 10325
+    pairs (n, p) with 1 ≤ n < 300 and p ≤ n prime, with no mismatch. No independent human mathematical review has been performed.
 
 alignment:
   namespace: "Erdos291"
