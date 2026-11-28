@@ -89,7 +89,11 @@ automation:
     line.
 
 fidelity:
-  divergences: "None. The theorem and definitions are copied verbatim from Formal Conjectures."
+  divergences: >-
+    None in the Lean statement or definitions, which are copied verbatim from Formal Conjectures.
+    The theorem docstring is corrected: the Formal Conjectures docstring claims that leading digit
+    p − 1 forces p ∣ (a_n, L_n) for every prime p, which fails for p = 2, and states the congruence
+    a_n ≡ H_k (mod p) without the factor L_n / q.
 
 review:
   status: "self-assessed"
